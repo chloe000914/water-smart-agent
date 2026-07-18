@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lifelines
+joblib
+flask
+faker
+openai>=1.0.0
+python-dotenv
